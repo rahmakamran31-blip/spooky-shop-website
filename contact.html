@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spooky Shop | Contact</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Shared website header -->
+    <header id="site-header">
+        <div class="container header-inner">
+            <a class="logo" href="index.html">🎃 Spooky Shop</a>
+            <nav aria-label="Main navigation">
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="products.html">Products</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    <main class="container section">
+        <h1 class="section-title">Contact Spooky Shop</h1>
+        <p class="section-intro">Have a question, want to place an order or request a custom Halloween product? We'd love to hear from you!</p>
+        <div class="contact-layout">
+            <!-- Business contact details -->
+            <section class="info-card">
+                <h2>Our Contact Details</h2>
+                <p><strong>Email:</strong> hello@spookyshop.gmail.com</p>
+                <p><strong>Phone:</strong> 020 7946 0123</p>
+                <p><strong>Location:</strong> 25 Pumpkin Lane, London,United Kingdom</p>
+                <p><strong>Opening Hours:</strong> Monday–Saturday, 10:00 AM–6:00 PM</p>
+                <h3>Custom Orders</h3>
+                <p>Contact us about customised cakes, painted pumpkins, costume ideas or bulk party decorations. Include your preferred design and date in your message so we can discuss your request.</p>
+            </section>
+            <!-- HTML contact form: visual form only in this static project -->
+            <section>
+                <form action="#" method="post">
+                    <h2>Send Us a Message</h2>
+                    <label for="name">Your Name</label>
+                    <input type="text" id="name" name="name" placeholder="Enter your name" required>
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" name="email" placeholder="Enter your email" required>
+                    <label for="subject">Subject</label>
+                    <select id="subject" name="subject">
+                        <option value="general">General enquiry</option>
+                        <option value="order">Product order</option>
+                        <option value="custom">Custom request</option>
+                        <option value="other">Other</option>
+                    </select>
+                    <label for="message">Your Message</label>
+                    <textarea id="message" name="message" placeholder="Write your message here..." required></textarea>
+                    <button class="button" type="submit">Send Message</button>
+                </form>
+            </section>
+        </div>
+    </main>
+    <!-- Shared footer -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Spooky Shop | Halloween fun for everyone!</p>
+            <p>Designed by Haunted Developers</p>
+        </div>
+    </footer>
+</body>
+</html>
